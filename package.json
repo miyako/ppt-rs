@@ -7,7 +7,7 @@
   ],
   "license": "MIT",
   "repository": "https://github.com/miyako/ppt-rs",
-  "version": "20.0.9",
+  "version": "21.0.0",
   "tool": {
     "platform": "macos",
     "branch": "20.x",
